@@ -8,15 +8,10 @@
 <!-- ---- algunos cambios realizados por ElmichiYT ---- 
      -> https://github.com/ElmichiYT                    -->
   <style>
-    @font-face {
-      font-family: 'Roboto Mono';
-      src: url("RobotoMono.ttf");
-    }
-
-    body, pre { font-family: 'Roboto Mono'; }
+    body, pre { font-family: monospace; }
     ::selection { color: white; background: #09f9;}
    
-    body { overflow-y: scroll; font: 16px 'Roboto Mono'; margin: 16px 24px; }
+    body { overflow-y: scroll; font: 16px monospace; margin: 16px 24px; }
     pre  { margin: 0; overflow-x: hidden; white-space: pre-wrap; }
 	#wrap { border: none; }
     #logo { display: block; width: 96px; height: auto; margin: 0 0 12px 0; border: none; }
@@ -24,26 +19,6 @@
     @media (prefers-color-scheme: dark) {
       body { background: #112; color: #fff; }
       a    { color: #6CF; text-decoration: none; border-bottom: 2px dotted currentColor;}
-    }
-
-    /* ---- htmlcommentbox ---- */
-    #HCB_comment_box, #HCB_comment_box * {
-      font-family: monospace, monospace !important;
-      background: transparent !important;
-      border: none !important;
-      box-shadow: none !important;
-      border-radius: 0 !important;
-    }
-    #HCB_comment_box { color: inherit; }
-    #HCB_comment_box a { color: inherit; text-decoration: underline; }
-    #HCB_comment_box textarea, #HCB_comment_box input {
-      font-family: monospace, monospace !important;
-      background: transparent !important;
-      border: 1px solid currentColor !important;
-      color: inherit !important;
-    }
-    @media (prefers-color-scheme: dark) {
-      #HCB_comment_box, #HCB_comment_box * { color: #fff !important; }
     }
   </style>
 </head>
@@ -162,24 +137,7 @@ interesante pero ando haciendo esto xq ando aburrido mi papu pana &lt;3
       renderContact(setup) + "\n\n" +
       SEP + "\n\n" +
       "contactame:\n\n" +
-      renderContact(contact) + "\n\n" +
-      SEP + "\n\n" +
-      `<div id="HCB_comment_box"><a href="http://www.htmlcommentbox.com">cargando comentarios...</a></div>`;
-  </script>
-
-  <link rel="stylesheet" type="text/css" href="https://www.htmlcommentbox.com/static/skins/bootstrap/twitter-bootstrap.css?v=0">
-  <script type="text/javascript" id="hcb">
-    /*<!--*/
-    if (!window.hcb_user) { hcb_user = {}; }
-    (function() {
-      var s = document.createElement("script"),
-          l = hcb_user.PAGE || ("" + window.location).replace(/'/g, "%27"),
-          h = "https://www.htmlcommentbox.com";
-      s.setAttribute("type", "text/javascript");
-      s.setAttribute("src", h + "/jread?page=" + encodeURIComponent(l).replace("+", "%2B") + "&mod=%241%24wq1rdBcg%24Ra3EEZpGFTF5h0V01P7xr%2F" + "&opts=16798&num=10&ts=1784127500644");
-      if (typeof s != "undefined") document.getElementsByTagName("head")[0].appendChild(s);
-    })();
-    /*-->*/
+      renderContact(contact);
   </script>
 
 </body>
