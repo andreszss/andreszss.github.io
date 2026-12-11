@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>pagina del andres</title>
-<link rel="icon" type="image/gif" href='data:image/gif;base64,R0lGODlhCwANAIEAAP////TKjWZjWwAAACH5BAEAAAMALAAAAAALAA0AAAhBAAcIHCCg4MCDBRMeFCgAQEMBCwkGmAgRoYCJAQwObAigo8ONHD1qDOnxI8GSIgdgRImxpceWLju2VEmxIMYBAQEAOw=='>
-<!-- ---- algunos cambios realizados por ElmichiYT ---- 
-     -> https://github.com/ElmichiYT                    -->
+  <link rel="icon" type="image/gif" href='data:image/gif;base64,R0lGODlhCwANAIEAAP////TKjWZjWwAAACH5BAEAAAMALAAAAAALAA0AAAhBAAcIHCCg4MCDBRMeFCgAQEMBCwkGmAgRoYCJAQwObAigo8ONHD1qDOnxI8GSIgdgRImxpceWLju2VEmxIMYBAQEAOw=='>
   <style>
     body, pre { font-family: monospace; }
-    ::selection { color: white; background: #09f9;}
-   
-    body { overflow-y: scroll; font: 16px monospace; margin: 16px 24px; }
-    pre  { margin: 0; overflow-x: hidden; white-space: pre-wrap; }
-	#wrap { border: none; }
+    ::selection { color: white; background: #09f9; }
+
+    body { font: 16px monospace; margin: 16px 24px; }
+    pre  { margin: 0; white-space: pre-wrap; }
+    #wrap { border: none; }
     #logo { display: block; width: 96px; height: auto; margin: 0 0 12px 0; border: none; }
+    .t    { text-decoration: none; border-bottom: none !important; }
+
     @media (max-width: 999px) { body { font-size: 1.94vw; } }
     @media (prefers-color-scheme: dark) {
       body { background: #112; color: #fff; }
-      a    { color: #6CF; text-decoration: none; border-bottom: 2px dotted currentColor;}
+      a    { color: #6CF; text-decoration: none; border-bottom: 2px dotted currentColor; }
       a:has(img) { border-bottom: none; }
     }
   </style>
@@ -58,8 +58,7 @@ interesante pero ando haciendo esto xq ando aburrido mi papu pana &lt;3
     ["coal",           "https://github.com/andreszss/coal",             "Script de shell que toma colores y los tranforma en una paleta para varias herramientas."],
     ["shlolcat",       "https://github.com/andreszss/shlolcat",         "Implementacion de lolcat escrita en POSIX sh."],
     ["flash",          "https://github.com/andreszss/flash",            "Script para flashear imagenes .iso a un USB."],
-    ["pkg",            "https://github.com/andreszss/pkg",              "Repositorio para KISS Linux que contiene paquetes que me parecen utiles. (deprecated)"],
-    ["vfetch-patches", "https://codeberg.org/andreszss/vfetch-patches", "Fork para pull-request para el repo de vfetch-patches."]
+    ["pkg",            "https://github.com/andreszss/pkg",              "Repositorio para KISS Linux que contiene paquetes que me parecen utiles. (deprecated)"]
   ]
   </script>
 
@@ -70,7 +69,6 @@ interesante pero ando haciendo esto xq ando aburrido mi papu pana &lt;3
   [
     ["OS",         "Gentoo Linux"],
     ["WM",         "Sway (wayland)"],
-    ["Kernel",     "gentoo-larry"],
     ["CPU",        "AMD Ryzen 3 5425U"],
     ["GPU",        "AMD Barcelo"],
     ["RAM",        "8GB DDR4"],
@@ -128,16 +126,17 @@ interesante pero ando haciendo esto xq ando aburrido mi papu pana &lt;3
 
     document.getElementById("output").innerHTML =
       intro + "\n\n" +
+      '<span id="001">[<a class="t" href="#001">001</a>]</span> Repos destacables\n' +
       SEP + "\n\n" +
-      "repos destacables:\n\n" +
       renderList(reposFeatured) + "\n\n" +
-      "otros repos:\n\n" +
+      '<span id="002">[<a class="t" href="#002">002</a>]</span> Otros repos\n' +
+      SEP + "\n\n" +
       renderList(reposOther) + "\n\n" +
+      '<span id="003">[<a class="t" href="#003">003</a>]</span> Setup\n' +
       SEP + "\n\n" +
-      "setup:\n\n" +
       renderContact(setup) + "\n\n" +
+      '<span id="004">[<a class="t" href="#004">004</a>]</span> Contactame\n' +
       SEP + "\n\n" +
-      "contactame:\n\n" +
       renderContact(contact) + "\n\n" +
       SEP + "\n\n" +
       '<a href="http://9front.org" target="_b"><img src="http://9front.org/img/power36.gif" border="0"></a>';
